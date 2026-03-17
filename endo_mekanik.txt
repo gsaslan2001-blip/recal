@@ -1,0 +1,82 @@
+Standart kanal aletlerinde transportasyon riskini azaltmak için uç dizaynı {{c1::keskin olmayan}} olarak üretilir;Endodonti - Mekanik Preparasyon - Alet Uç Dizaynı
+Retreatment eğelerinde guta perka sökülebilmesi için uç dizaynı {{c1::keskin}} olmalıdır;Endodonti - Mekanik Preparasyon - Alet Uç Dizaynı
+ISO standartlarındaki K-tipi veya H-tipi el eğesinin taper değeri {{c1::%2}}'dir (her 1 mm'de 0.02 mm çap artışı);Endodonti - Mekanik Preparasyon - Standart Alet Özellikleri
+25 numaralı, %2 taperli bir eğenin D16 çapı {{c1::0.57}} mm'dir (0.25 + 16 × 0.02);Endodonti - Mekanik Preparasyon - Standart Alet Özellikleri
+Standartlaştırılmış aletlerde 60 numaraya kadar çap artışı {{c1::5'er}} birim (0.05 mm), 60 numaradan sonra {{c2::10'ar}} birim (0.10 mm) artarak ilerler;Endodonti - Mekanik Preparasyon - Standart Alet Özellikleri
+Kanal aleti çalışan kısmının başladığı nokta {{c1::D0}}, bittiği nokta {{c2::D16}} olarak adlandırılır;Endodonti - Mekanik Preparasyon - Standart Alet Özellikleri
+Standartlaştırılmış kanal aletlerinde çalışan kısım uzunluğu {{c1::16 mm}}'dir;Endodonti - Mekanik Preparasyon - Standart Alet Özellikleri
+Kanal aletleri {{c1::21}}, {{c1::25}} ve {{c1::31}} mm uzunluklarda temin edilebilir;Endodonti - Mekanik Preparasyon - Standart Alet Özellikleri
+Kesici kenarın eğenin uzun aksıyla yaptığı açıya {{c1::heliks açısı}} denir;Endodonti - Mekanik Preparasyon - Alet Geometrisi
+Heliks açısı arttıkça spiral sayısı {{c1::artar}}, yiv adımı ise {{c2::azalır}};Endodonti - Mekanik Preparasyon - Alet Geometrisi
+Rake açısı negatif olduğunda alet {{c1::kazıma}} yaparken, pozitif olduğunda {{c2::kesme}} yapar;Endodonti - Mekanik Preparasyon - Rake Açısı
+K-File'ın rake açısı {{c1::negatif}}'tir ve bu nedenle dentine {{c1::kazıma}} işlemi uygulanır;Endodonti - Mekanik Preparasyon - K-File Özellikleri
+Rake açısı ile kesme açısının toplamı {{c1::90}} derecedir;Endodonti - Mekanik Preparasyon - Alet Açı Parametreleri
+Kesme açısı pozitif ise alet {{c1::kesme}}, negatif ise {{c2::kazıma}} işlemi yapar;Endodonti - Mekanik Preparasyon - Alet Açı Parametreleri
+Resiprokasyon sırasında kesme açısına dönüşen, aletin arkasındaki kesme açısına {{c1::temizleme açısı (clearance angle)}} denir;Endodonti - Mekanik Preparasyon - Alet Açı Parametreleri
+Kanal eğesinin vidalanma eğilimini azaltan ve transportasyon riskini düşüren yapıya {{c1::radyal alan (marjinal alan)}} denir;Endodonti - Mekanik Preparasyon - Radyal Alan
+Radyal alanlar tarafından yaratılan sürtünmeyi azaltmak için oluşturulan boşluklara {{c1::relief}} denir;Endodonti - Mekanik Preparasyon - Radyal Alan
+Tirnerf ailesinin düz tipi olan, yol bulucu ve kanal kurutma amacıyla kullanılan alete {{c1::Miller sondu}} adı verilir;Endodonti - Mekanik Preparasyon - Tirnerf
+Stepback tekniğinde etkin olan, 90° döndürme-çekme hareketiyle çalışan ve spiralleri seyrek olan kanal aleti {{c1::reamer}}'dır;Endodonti - Mekanik Preparasyon - Reamer
+K-File'da spiral yoğunluğu {{c1::1.5-2.5}} spiral/mm iken reamer'da {{c2::0.5-1}} spiral/mm'dir;Endodonti - Mekanik Preparasyon - K-File vs Reamer
+Hedström eğesinin kesici kenar - uzun aks açısı {{c1::60-65}} derecedir ve bu özellik nedeniyle yalnızca {{c1::çekme}} hareketinde kesme yapar;Endodonti - Mekanik Preparasyon - H-File Özellikleri
+H-File ile K-File karşılaştırıldığında kesme etkinliği {{c1::H-File}}'da daha fazladır because H-File daha {{c1::pozitif}} kesme açısına sahiptir;Endodonti - Mekanik Preparasyon - H-File vs K-File
+H-File ile reaming hareketi yapılamaz çünkü bıçaklar dentine saplanır ve torsiyonel direncin {{c1::düşük}} olması nedeniyle alet {{c1::kırılır}};Endodonti - Mekanik Preparasyon - H-File Özellikleri
+K-File ile H-File özelliklerini birleştiren hibrid alet {{c1::Flex-R (Roane)}} olarak adlandırılır;Endodonti - Mekanik Preparasyon - Hibrid Aletler
+Kalsifiye kanallar için Kerr firması tarafından geliştirilen, K-File benzeri hibrid alet {{c1::Pathfinder}}'dır;Endodonti - Mekanik Preparasyon - Hibrid Aletler
+Ucu düz-yassı olan ve vertikal kondansasyonda kullanılan alet {{c1::plugger}}, ucu sivri olan ve lateral kondansasyonda kullanılan alet ise {{c2::spreader}}'dır;Endodonti - Mekanik Preparasyon - Spreader ve Plugger
+Gates Glidden frezlerin çap aralığı No.1'de {{c1::0.50 mm}}, No.6'da {{c2::1.50 mm}}'dir ve her numara {{c1::0.20 mm}} artarak ilerler;Endodonti - Mekanik Preparasyon - Gates Glidden
+Endodontik alet sınıflamasında NiTi döner aletler {{c1::Grup 3}}'te yer alır;Endodonti - Mekanik Preparasyon - Alet Sınıflaması
+NiTi alaşımının paslanmaz çelikten esnek olmasını sağlayan fiziksel özellik {{c1::düşük elastikiyet modülü}} ile {{c1::östenit-martenzit faz dönüşümü}} (süperelastisite) kombinasyonudur;Endodonti - Mekanik Preparasyon - NiTi Özellikleri
+NiTi alaşımında düşük stres ve yüksek sıcaklıkta {{c1::ostenitik}} faz, yüksek stres ve düşük sıcaklıkta {{c2::martensitik}} faz baskındır;Endodonti - Mekanik Preparasyon - NiTi Faz Yapısı
+NiTi döner aletler devamlı {{c1::360°}} rotasyon ve {{c1::düşük sabit hız}} ile kullanılır;Endodonti - Mekanik Preparasyon - Rotary NiTi Özellikleri
+Aşırı eğimli kanallarda rotary NiTi kullanımında yüksek {{c1::koniklikli (taper)}} aletler kullanılmamalıdır;Endodonti - Mekanik Preparasyon - Rotary NiTi Kullanım Prensipleri
+Rotary NiTi kullanımında tercih edilen preparasyon tekniği {{c1::crown-down}}'dır;Endodonti - Mekanik Preparasyon - Rotary NiTi Kullanım Prensipleri
+Ultrasonik sistemlerde titreşim frekansı {{c1::25-30 kHz}} (20.000-25.000 titreşim/sn) aralığındadır;Endodonti - Mekanik Preparasyon - Ultrasonik Sistemler
+Ultrasonik sistemler {{c1::elektromanyetik}} enerji kaynağıyla çalışırken sonik sistemler {{c2::hava basıncı}} ile çalışır;Endodonti - Mekanik Preparasyon - Ultrasonik vs Sonik
+Sonik sistemlerin titreşim frekansı {{c1::2-3 kHz}} (1800-3000 titreşim/sn) aralığındadır;Endodonti - Mekanik Preparasyon - Sonik Sistemler
+Kanal aletinin ucu 3 mm gömüldükten sonra 45° yatay bükülmesiyle ölçülen özelliğe {{c1::eğilme momenti}} denir;Endodonti - Mekanik Preparasyon - Mekanik Parametreler
+Kanal aletinin ucu 3 mm gömüldükten sonra kırılana kadar döndürülmesiyle ölçülen kuvvete {{c1::torsiyon}} denir ve birimi {{c2::GEM (gram x cm)}}'dir;Endodonti - Mekanik Preparasyon - Mekanik Parametreler
+Torsiyon ölçümünde kırılmaya kadar oluşan açı değerine {{c1::defleksiyon}} denir ve birimi {{c2::GRAD}}'dır;Endodonti - Mekanik Preparasyon - Mekanik Parametreler
+Endodontik tedaviler {{c1::minör apikal çap}} seviyesinde sonlandırılır;Endodonti - Çalışma Boyu - Sonlandırma Noktası
+Taşkın kök kanal dolgularında görülen komplikasyonlar flare up, {{c1::post-op ağrı}} ve yara iyileşmesinde gecikmedir;Endodonti - Çalışma Boyu - Sonlandırma Noktası
+Apikal kemik ya da kök rezorpsiyonu yoksa çalışma boyu kök ucundan {{c1::1 mm}} koronalde sonlandırılmalıdır;Endodonti - Çalışma Boyu - Klinik Eşikler
+Sadece kemik rezorpsiyonu varsa çalışma boyu kök ucundan {{c1::1,5 mm}} koronalde sonlandırılmalıdır;Endodonti - Çalışma Boyu - Klinik Eşikler
+Hem kemik hem kök rezorpsiyonu varlığında çalışma boyu kök ucundan {{c1::2 mm}} koronalde sonlandırılmalıdır;Endodonti - Çalışma Boyu - Klinik Eşikler
+Retreatment yapılırken çalışma boyu kök ucundan {{c1::1-2 mm}} koronalde bitirilmelidir;Endodonti - Çalışma Boyu - Klinik Eşikler
+Apikal foramen, radyolojik apeksten {{c1::0,5-1 mm}} koronaldedir;Endodonti - Çalışma Boyu - Anatomi
+Minör apikal çap, apikal foramenden {{c1::0,5-1,5 mm}} koronaldedir;Endodonti - Çalışma Boyu - Anatomi
+Yaşlı hastalarda çalışma boyu radyolojik apeksten {{c1::3-4 mm}} kısa olabilir;Endodonti - Çalışma Boyu - Özel Durumlar
+Kök ucunda rezorpsiyon varsa çalışma boyu radyografik apeksten ilave {{c1::0,5 mm}} daha kısa hesaplanmalıdır;Endodonti - Çalışma Boyu - Özel Durumlar
+Radyografik yöntemlerde iki boyutlu görüntü nedeniyle {{c1::bukkolingual}} inceleme yapılamaz;Endodonti - Çalışma Boyu - Radyografik Dezavantajlar
+Radyografik distorsiyon riskini azaltmak için {{c1::paralel teknik}} kullanılmalıdır;Endodonti - Çalışma Boyu - Radyografik Dezavantajlar
+Birinci nesil elektronik apeks bulucular, oral mukoza ile periodontal membran arasındaki elektriksel direncin sabit {{c1::6,5 kΩ}} olması fikrine dayanır;Endodonti - Çalışma Boyu - EAB
+Modern elektronik apeks bulucular {{c1::empedans farkı ölçümü}} prensibine göre çalışır;Endodonti - Çalışma Boyu - EAB Mekanizması
+Modern EAB'larda iki farklı frekanslı akım kullanılarak iki empedans ölçümü arasındaki {{c1::maksimum fark}} apeks noktasını belirler;Endodonti - Çalışma Boyu - EAB Mekanizması
+EAB kullanımında en uygun yöntem EAB ile {{c1::radyografinin}} birlikte kullanımıdır;Endodonti - Çalışma Boyu - EAB Kullanım Prensipleri
+EAB doğru tespit oranını artırmak için {{c1::crown-down}} preparasyon yöntemi ile birlikte kullanılmalıdır;Endodonti - Çalışma Boyu - EAB Kullanım Prensipleri
+EAB, {{c1::kök ucu açık}} dişlerde kullanıma uygun değildir;Endodonti - Çalışma Boyu - EAB Kontrendikasyon
+EAB ölçüm anında aletin {{c1::metale}} değmesi yanlış sonuçlara neden olabilir;Endodonti - Çalışma Boyu - EAB Risk
+EAB, {{c1::kalp pili}} taşıyan hastalarda konsültasyon edilmeden kullanılması önerilmez;Endodonti - Çalışma Boyu - EAB Kontrendikasyon
+Apikal patensi işleminde {{c1::08-10-15 no}} K-tipi eğeler ile apikal foramenden hafifçe geçilerek kanal yolunun açıklığı kontrol edilir;Endodonti - Biyomekanik Preparasyon - Apikal Patensi
+Apikal patensi işleminde NaOCl dolu kanalda debrisin apekse taşma riski {{c1::çok düşük}}tür ve post-op semptom artışına neden olmaz;Endodonti - Biyomekanik Preparasyon - Apikal Patensi
+Eğeleme hareketi, {{c1::H-tipi}} eğelerle yapılan kanal duvarları boyunca çekme hareketidir;Endodonti - Biyomekanik Preparasyon - Alet Hareketleri
+Reaming hareketi {{c1::düz kanallar}}da kullanılması önerilen alet hareketidir;Endodonti - Biyomekanik Preparasyon - Alet Hareketleri
+Step-back yönteminde en az üç boy standart preparasyondan sonra kullanılan son eğe {{c1::MAF (Master Apical File)}} olarak adlandırılır;Endodonti - Kanal Şekillendirme - Step-Back
+Step-back yönteminde her sonraki alet çalışma boyundan {{c1::1-0,5 mm}} kısa kullanılır;Endodonti - Kanal Şekillendirme - Step-Back
+Şekillendirme sırasında bir önceki eğeye dönme işlemi {{c1::rekapitülasyon}} olarak adlandırılır<br>---<br>Amacı: çalışma boyunu korumak, debris tıkanmasını önlemek, basamak oluşumunu önlemek.;Endodonti - Kanal Şekillendirme - Rekapitülasyon
+Antikurvatür yönteminde kanal eğesi eğimin {{c1::aksi}} yönünde çalıştırılır;Endodonti - Kanal Şekillendirme - Antikurvatür
+Progresif genişletme yönteminde Gates-Glidden frezlerle preparasyon, kanal duvarında {{c1::basamak oluşumunu}} önlemek amacıyla yapılır;Endodonti - Kanal Şekillendirme - Progresif Genişletme
+Dengeli kuvvet uygulamasının amacı aleti kanalın merkezinde tutmak ve {{c1::kanal transportasyonunu}} önlemektir;Endodonti - Kanal Şekillendirme - Dengeli Kuvvet
+Dengeli kuvvet yöntemi (Roane) en az kanal sapmasına yol açan eğe tipi {{c1::K-tipi, Flex-R veya GT}} el eğeleridir;Endodonti - Kanal Şekillendirme - Dengeli Kuvvet
+Dengeli kuvvet yönteminde Step 2'de saat yönünün tersine {{c1::180-270°}} basınçlı rotasyon ile eğe dentinden ayrılır ve karakteristik klik sesi duyulur;Endodonti - Kanal Şekillendirme - Dengeli Kuvvet Adımları
+Dengeli kuvvet yönteminde Step 4'te alet saat yönünde {{c1::360-720°}} rotasyon ile kanaldan çıkarılır;Endodonti - Kanal Şekillendirme - Dengeli Kuvvet Adımları
+Dengeli kuvvet yönteminde CCW basınçlı rotasyon sırasında dentine sıkışan eğe {{c1::deforme veya kırılabilir}}<br>---<br>Bu nedenle uygulanan basınç eğenin kalınlığına göre kontrollü olmalıdır.;Endodonti - Kanal Şekillendirme - Dengeli Kuvvet Risk
+Crown-down yöntemi alet-kanal temas alanını azaltarak {{c1::kırılma riskini}} azaltmayı amaçlar;Endodonti - Kanal Şekillendirme - Crown-Down
+Crown-down yönteminde gerçek çalışma boyuna ulaşan ilk eğeden sonra apikal bölge {{c1::3 boy}} daha genişletilir;Endodonti - Kanal Şekillendirme - Crown-Down
+Step-down yönteminde crown-down ile temel fark: step-down'da önce {{c1::kanal boyu}} ölçülür, crown-down'da ise önce koronal genişletilir sonra kanal boyu ölçülür<br>---<br>Step-down, step-back ve basınçsız crown-down kombinasyonudur.;Endodonti - Kanal Şekillendirme - Step-Down vs Crown-Down
+Double-flare yöntemi {{c1::kalsifiye kanallar}}, genç daimi dişler ve açık apeksli dişlerde kontrendikedir;Endodonti - Kanal Şekillendirme - Double-Flare
+Double-flare yönteminde K-tipi eğelerle büyükten küçüğe crown-down ile {{c1::40 numaraya}} kadar apikal genişletme yapılır;Endodonti - Kanal Şekillendirme - Double-Flare
+Canal Master aletlerinde {{c1::kesici olmayan}} uç bölümü apikaldeki hatalı şekillendirmeleri önler;Endodonti - Kanal Şekillendirme - Canal Master
+Canal Master alternatifi olarak aynı amaçla kullanılabilen alet {{c1::Flexogate}} enstrümanıdır;Endodonti - Kanal Şekillendirme - Canal Master
+Hem el aletleri hem döner aletlerin bir arada kullanıldığı teknik {{c1::hibrit teknik}} olarak adlandırılır;Endodonti - Kanal Şekillendirme - Hibrit Teknik
+Koronalden apikale genişletme yöntemlerinin ortak avantajı olarak koronal bölgenin genişlemesi irrigasyon solüsyonları için {{c1::rezervuar}} görevi görür;Endodonti - Kanal Şekillendirme - Crown-Down Avantajlar
